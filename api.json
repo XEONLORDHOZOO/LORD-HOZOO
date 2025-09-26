@@ -1,0 +1,201 @@
+
+
+<script type="application/json" data-content-len="9345" data-sjs="" data-processed="1">
+{"require":[["ScheduledServerJS","handle",null,[{"__bbox":{"define":[["cr:310",["RunWWW"],{"__rc":["RunWWW",null]},-1],["cr:1078",[],{"__rc":[null,null]},-1],["cr:1080",["unexpectedUseInComet"],{"__rc":["unexpectedUseInComet",null]},-1],["cr:1126",["TimeSliceSham"],{"__rc":["TimeSliceSham",null]},-1],["cr:3725",["clearTimeoutWWWOrMobile"],{"__rc":["clearTimeoutWWWOrMobile",null]},-1],["cr:4344",["setTimeoutWWWOrMobile"],{"__rc":["setTimeoutWWWOrMobile",null]},-1],["cr:6640",[],{"__rc":[null,null]},-1],["cr:7385",["clearIntervalWWW"],{"__rc":["clearIntervalWWW",null]},-1],["cr:7386",["clearTimeoutWWW"],{"__rc":["clearTimeoutWWW",null]},-1],["cr:7388",["setIntervalWWW"],{"__rc":["setIntervalWWW",null]},-1],["cr:7389",["setIntervalAcrossTransitionsWWW"],{"__rc":["setIntervalAcrossTransitionsWWW",null]},-1],["cr:7390",["setTimeoutWWW"],{"__rc":["setTimeoutWWW",null]},-1],["cr:7391",["setTimeoutAcrossTransitionsWWW"],{"__rc":["setTimeoutAcrossTransitionsWWW",null]},-1],["cr:8959",["DTSG"],{"__rc":["DTSG",null]},-1],["cr:8960",["DTSG_ASYNC"],{"__rc":["DTSG_ASYNC",null]},-1],["cr:696703",["JSScheduler"],{"__rc":["JSScheduler",null]},-1],["cr:806696",["clearTimeoutComet"],{"__rc":["clearTimeoutComet",null]},-1],["cr:807042",["setTimeoutComet"],{"__rc":["setTimeoutComet",null]},-1],["cr:896461",["setIntervalComet"],{"__rc":["setIntervalComet",null]},-1],["cr:896462",["setIntervalComet"],{"__rc":["setIntervalComet",null]},-1],["cr:925100",["RunComet"],{"__rc":["RunComet",null]},-1],["cr:986633",["setTimeoutComet"],{"__rc":["setTimeoutComet",null]},-1],["cr:1003267",["clearIntervalComet"],{"__rc":["clearIntervalComet",null]},-1],["cr:734",[],{"__rc":[null,null]},-1],["cr:755",["warningWWW"],{"__rc":["warningWWW",null]},-1],["cr:1293",["ReactDOM.classic"],{"__rc":["ReactDOM.classic",null]},-1],["cr:4874",[],{"__rc":[null,null]},-1],["cr:5128",[],{"__rc":[null,null]},-1],["cr:7162",["ReactDOMCompatibilityLayer"],{"__rc":["ReactDOMCompatibilityLayer",null]},-1],["cr:15957",[],{"__rc":[null,null]},-1],["cr:22912",[],{"__rc":[null,null]},-1],["cr:1064332",[],{"__rc":[null,null]},-1],["cr:1106516",[],{"__rc":[null,null]},-1],["cr:1108857",[],{"__rc":[null,null]},-1],["cr:1294158",["React.classic"],{"__rc":["React.classic",null]},-1],["cr:1294159",["ReactDOM.classic"],{"__rc":["ReactDOM.classic",null]},-1],["CometPersistQueryParams",[],{"relative":{},"domain":{}},6231],["GetAsyncParamsExtraData",[],{"extra_data":{}},7511],["AdsManagerReadRegions",[],{"excluded_endpoints":["\/am_tabular","\/ad_limits_insights","\/ads_reporting","\/column_suggestions","\/customaudiences","\/insights","\/reporting","\/edit","\/adspixels"],"excluded_preloaders":["AdsPEInsightsEdgeDataLoaderPreloader","AdsPEInsightsEdgeSummaryDataLoaderPreloader","AdsPEInsightsColumnPresetDataLoaderPreloader","AdsReportBuilderBusinessViewReportPreloader","AdsReportBuilderAdAccountViewReportPreloader","AdsReportBuilderManageUnifiedReportsPreloader"]},7950],["BootloaderConfig",[],{"deferBootloads":false,"enableLoadingUnavailableResources":true,"enableRetryOnStuckResource":false,"immediatesBugFixKillswitch":true,"jsRetries":[200,500],"jsRetryAbortNum":2,"jsRetryAbortTime":5,"silentDups":true,"timeout":60000,"tieredLoadingFromTier":100,"delayImmediateBootloads":false,"hypStep4":true,"phdOn":false,"phdSeparateBitmaps":false,"btCutoffIndex":728,"fastPathForAlreadyRequired":true,"earlyRequireLazy":false,"enableTimeoutLoggingForNonComet":true,"deferLongTailManifest":true,"lazySoT":false,"csrOn":true,"nonce":"rgT85MQ9","translationRetries":[200,500],"translationRetryAbortNum":3,"translationRetryAbortTime":50},329],["CSSLoaderConfig",[],{"timeout":5000,"loadEventSupported":true},619],["DTSGInitialData",[],{},258],["ServerNonce",[],{"ServerNonce":"cgcCEtXYYh_CEbmV1wUjv7"},141],["SiteData",[],{"server_revision":1027622497,"client_revision":1027622497,"push_phase":"C3","pkg_cohort":"HYP:whatsapp_comet_pkg","haste_session":"20357.HYP:whatsapp_comet_pkg.2.1...0","pr":2,"manifest_base_uri":"https:\/\/static.whatsapp.net","manifest_origin":"whatsapp","manifest_version_prefix":"","be_one_ahead":true,"is_rtl":false,"is_experimental_tier":false,"is_jit_warmed_up":true,"hsi":"7554204830949708078","semr_host_bucket":"6","bl_hash_version":2,"comet_env":17,"wbloks_env":false,"ef_page":"comet.whatsapp.web.WAXWhatsAppWebMobileController","compose_bootloads":false,"spin":4,"__spin_r":1027622497,"__spin_b":"trunk","__spin_t":1758850373,"vip":"157.240.7.54"},317],["SprinkleConfig",[],{"param_name":"jazoest","version":2,"should_randomize":false},2111],["PromiseUsePolyfillSetImmediateGK",[],{"www_always_use_polyfill_setimmediate":false},2190],["JSErrorLoggingConfig",[],{"appId":167028690535322,"extra":[],"reportInterval":50,"sampleWeight":null,"sampleWeightKey":"__jssesw","projectBlocklist":[]},2776],["ImmediateImplementationExperiments",[],{"prefer_message_channel":true},3419],["DTSGInitData",[],{"token":"","async_get_token":""},3515],["UriNeedRawQuerySVConfig",[],{"uris":["dms.netmng.com","doubleclick.net","r.msn.com","watchit.sky.com","graphite.instagram.com","www.kfc.co.th","learn.pantheon.io","www.landmarkshops.in","www.ncl.com","s0.wp.com","www.tatacliq.com","bs.serving-sys.com","kohls.com","lazada.co.th","xg4ken.com","technopark.ru","officedepot.com.mx","bestbuy.com.mx","booking.com","nibio.no","myworkdayjobs.com","united-united.com","gcc.gnu.org"]},3871],["InitialCookieConsent",[],{"deferCookies":false,"initialConsent":[1,2],"noCookies":false,"shouldShowCookieBanner":false,"shouldWaitForDeferredDatrCookie":false,"optedInIntegrations":[],"hasGranularThirdPartyCookieConsent":false,"exemptedIntegrations":["advertiser_hosted_pixel","airbus_sat","amazon_media","apps_for_office","arkose_captcha","aspnet_cdn","autodesk_fusion","bing_maps","bing_widget","boku_wallet","bootstrap","box","cardinal_centinel_api","chromecast_extensions","cloudflare_cdnjs","cloudflare_datatables","cloudflare_relay","conversions_api_gateway","demandbase_api","digitalglobe_maps_api","dlocal","dropbox","esri_sat","fastly_relay","gmg_pulse_embed_iframe","google_ads_conversions_tag","google_drive","google_fonts_legacy","google_hosted_libraries","google_oauth_api","google_oauth_api_v2","google_recaptcha","here_map_ext","hive_streaming_video","iproov","isptoolbox","jquery","js_delivr","kbank","mastercard_click_to_pay","mathjax","meshy","metacdn","microsoft_excel","microsoft_office_addin","microsoft_onedrive","microsoft_speech","microsoft_teams","mmi_tiles","oculus","open_street_map","paypal_billing_agreement","paypal_fastlane_sdk","paypal_oauth_api","payu","payu_india","plaid","platformized_adyen_checkout","plotly","pydata","razorpay","recruitics","rstudio","salesforce_lighting","shopify_app_bridge","stripe","team_center","tripshot","trustly_direct_debit_ach","twilio_voice","unifier","unpkg","unsplash_api","unsplash_image_loading","vega","whatsapp_arkose_captcha","yoti_api","youtube_oembed_api"]},4328],["BootloaderEndpointConfig",[],{"retryEnabled":false,"debugNoBatching":false,"maxBatchSize":-1,"endpointURI":"https:\/\/web.whatsapp.com\/ajax\/bootloader-endpoint\/","adsManagerReadRegions":false},5094],["cr:2682",["warningComet"],{"__rc":["warningComet",null]},-1],["cr:11202",[],{"__rc":[null,null]},-1],["cr:1105154",[],{"__rc":[null,null]},-1],["cr:5277",["ReactDOM.classic.prod-or-profiling"],{"__rc":["ReactDOM.classic.prod-or-profiling",null]},-1],["cr:13683",[],{"__rc":[null,null]},-1],["cr:1292365",["React-prod.classic"],{"__rc":["React-prod.classic",null]},-1],["WebDriverConfig",[],{"isTestRunning":false,"isJestE2ETestRun":false,"isXRequestConfigEnabled":false,"auxiliaryServiceInfo":{},"testPath":null,"originHost":null,"experiments":null},5332],["cr:983844",[],{"__rc":[null,null]},-1],["cr:1072546",[],{"__rc":[null,null]},-1],["cr:1072547",[],{"__rc":[null,null]},-1],["cr:1072549",[],{"__rc":[null,null]},-1],["cr:5278",["ReactDOM-prod.classic"],{"__rc":["ReactDOM-prod.classic",null]},-1],["cr:5695",["EventListenerWWW"],{"__rc":["EventListenerWWW",null]},-1],["cr:8909",["ReactFiberErrorDialogWWW"],{"__rc":["ReactFiberErrorDialogWWW",null]},-1],["cr:1353359",["CometEventListener"],{"__rc":["CometEventListener",null]},-1],["LSD",[],{"token":"HRkoNO0EWXFdvYt9WOCIJi"},323],["CurrentUserInitialData",[],{"ACCOUNT_ID":"0","USER_ID":"0","NAME":"","SHORT_NAME":null,"IS_BUSINESS_PERSON_ACCOUNT":false,"HAS_SECONDARY_BUSINESS_PERSON":false,"IS_FACEBOOK_WORK_ACCOUNT":false,"IS_INSTAGRAM_BUSINESS_PERSON":false,"IS_WABA_BUSINESS_PERSON":false,"IS_MESSENGER_ONLY_USER":false,"IS_DEACTIVATED_ALLOWED_ON_MESSENGER":false,"IS_MESSENGER_CALL_GUEST_USER":false,"IS_WORK_MESSENGER_CALL_GUEST_USER":false,"IS_WORKROOMS_USER":false,"APP_ID":"167028690535322","IS_BUSINESS_DOMAIN":false,"NON_FACEBOOK_USER_ID":"0"},270],["WebConnectionClassServerGuess",[],{"connectionClass":"UNKNOWN"},4705]],"require":[["CometPrelude"],["JSScheduler"],["ServerJS"],["ScheduledApplyEach"],["CometResourceScheduler"],["WAWebMobileCometRoot","init",[],[{"elementId":"mount_0_0_\/B"}]]],"phd2_indexes":":248,10,240,231,236,24,8,3,13,15,14,137,100,16,135,9,12,11,98,138,136,142,139,7,22,20,18,140,145,144,149,27,147,141"}},{"__bbox":{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierOneBeforeScheduler"]]]}},{"__bbox":{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierOneInsideScheduler"]]]}}]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="83" data-sjs="" data-processed="1">
+{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierOneEnd"]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+
+<script type="application/json" data-content-len="80" data-sjs="" data-processed="1">
+{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierTwo"]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<link rel="preload" href="https://static.whatsapp.net/rsrc.php/v4ihKP4/yt/l/id_ID-j/9YJhdBlduHj.js" as="script" crossorigin="anonymous" nonce="">
+
+<script src="https://static.whatsapp.net/rsrc.php/v4ihKP4/yt/l/id_ID-j/9YJhdBlduHj.js" data-bootloader-hash="CerKTCR" async="1" crossorigin="anonymous" data-p=":51" data-btmanifest="1027622497_main" data-c="1" id="u_0_0_Y5">
+
+</script>
+
+
+<script type="application/json" data-content-len="854" data-sjs="" data-processed="1">
+{"require":[["HasteSupportData","handle",null,[{"bxData":{"15023":{"uri":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/yv\/r\/Sp4W4EutPgn.png"}},"gkxData":{"4112":{"result":false,"hash":null},"5943":{"result":false,"hash":null},"7685":{"result":false,"hash":null},"10314":{"result":false,"hash":null},"16915":{"result":false,"hash":null},"17038":{"result":true,"hash":null},"17565":{"result":false,"hash":null},"21106":{"result":true,"hash":null},"21107":{"result":false,"hash":null},"26256":{"result":false,"hash":null},"26258":{"result":true,"hash":null},"26259":{"result":false,"hash":null}},"justknobxData":{"371":{"r":true},"1617":{"r":166},"1618":{"r":8},"1619":{"r":1},"1620":{"r":2},"1621":{"r":4},"1622":{"r":0},"1623":{"r":6},"1624":{"r":1},"1662":{"r":2},"1663":{"r":14},"1664":{"r":2},"1854":{"r":false},"2269":{"r":true},"3717":{"r":1}}}]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="161" data-sjs="" data-processed="1">
+{"require":[["Bootloader","handlePayload",null,[{"consistency":{"rev":1027622497},"rsrcTags":["u_0_0_Y5"],"indexUpgrades":{"__hsdp":":242,17,31,21,279,143"}}]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="1921" data-sjs="" data-processed="1">
+{"require":[["ScheduledServerJS","handle",null,[{"__bbox":{"define":[["cr:4722",[],{"__rc":[null,null]},-1],["cr:4941",[],{"__rc":[null,null]},-1],["cr:5411",[],{"__rc":[null,null]},-1],["cr:7730",["getFbtResult"],{"__rc":["getFbtResult",null]},-1],["cr:17160",[],{"__rc":[null,null]},-1],["cr:17219",[],{"__rc":[null,null]},-1],["cr:23442",["useWAWebFocusState"],{"__rc":["useWAWebFocusState",null]},-1],["IntlVariationHoldout",[],{"disable_variation":false},6533],["IntlNumberTypeProps",["IntlCLDRNumberType01"],{"module":{"__m":"IntlCLDRNumberType01"}},7027],["WAWebWaUlCookie",[],{"waul_cookie":""},8269],["IntlPhonologicalRules",[],{"meta":{},"patterns":{}},1496],["IntlViewerContext",[],{"GENDER":3,"regionalLocale":null},772],["NumberFormatConfig",[],{"decimalSeparator":",","numberDelimiter":".","minDigitsForThousandsSeparator":4,"standardDecimalPatternInfo":{"primaryGroupSize":3,"secondaryGroupSize":3},"numberingSystemData":null},54],["cr:1183579",["InlineFbtResultImplComet"],{"__rc":["InlineFbtResultImplComet",null]},-1],["FbtResultGK",[],{"shouldReturnFbtResult":true,"inlineMode":"NO_INLINE"},876],["FbtQTOverrides",[],{"overrides":{}},551]],"require":[["WAWebMobileLandingInitializer.react"],["emptyFunction","thatReturns",["RequireDeferredReference"],[[{"__dr":"WAWebMobileLandingInitializer.react"}]]],["RequireDeferredReference","unblock",[],[["WAWebMobileLandingInitializer.react"],"sd"]],["RequireDeferredReference","unblock",[],[["WAWebMobileLandingInitializer.react"],"css"]],["CometResourceScheduler","registerHighPriHashes",null,[["q2\/XtGs","54jMAaG","ciX8HiY","T5ioGGj","lWGGSlE","g0qKVIV","c1THagV","mD f98q","oXTkfTH","CerKTCR"]]]],"phd2_indexes":":242,17,31,21,279,143"}},{"__bbox":{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierTwoBeforeScheduler"]]]}},{"__bbox":{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierTwoInsideScheduler"]]]}}]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="83" data-sjs="" data-processed="1">
+{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierTwoEnd"]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+
+<script type="application/json" data-content-len="82" data-sjs="" data-processed="1">
+{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierThree"]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="206" data-sjs="" data-processed="1">
+{"require":[["HasteSupportData","handle",null,[{"clpData":{"1838142":{"r":1,"s":1},"1848815":{"r":0},"5779":{"r":0}},"gkxData":{"21043":{"result":false,"hash":null}},"justknobxData":{"3786":{"r":true}}}]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="772" data-sjs="" data-processed="1">
+{"require":[["Bootloader","handlePayload",null,[{"consistency":{"rev":1027622497},"rsrcMap":{"WEbMEyT":{"type":"js","src":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/yN\/r\/U77aB06GJyF.js","c":1,"p":":35","m":"1027622497_main"},"fgqZU4Y":{"type":"js","src":"https:\/\/static.whatsapp.net\/rsrc.php\/v4iaUv4\/ys\/l\/id_ID-j\/QNQOlDC33G0.js","c":1,"p":":6","m":"1027622497_main"},"JvuPoM ":{"type":"js","src":"https:\/\/static.whatsapp.net\/rsrc.php\/v4ibHI4\/yG\/l\/id_ID-j\/WW-SdlQqp9e.js","c":1,"p":":53","m":"1027622497_main"},"rG1CrjG":{"type":"js","src":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/y4\/r\/xFzncp9LOxO.js","c":1,"p":":24","m":"1027622497_main"}},"sotUpgrades":["WEbMEyT","fgqZU4Y","JvuPoM ","rG1CrjG"],"indexUpgrades":{"__hsdp":":36,39,249,19"}}]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="5482" data-sjs="" data-processed="1">
+{"require":[["ScheduledServerJS","handle",null,[{"__bbox":{"define":[["cr:8828",[],{"__rc":[null,null]},-1],["cr:1094907",[],{"__rc":[null,null]},-1],["cr:8958",["FBJSON"],{"__rc":["FBJSON",null]},-1],["ServerTimeData",[],{"serverTime":1758850373414,"timeOfRequestStart":1758850373311.7,"timeOfResponseStart":1758850373400.4},5943],["ZeroCategoryHeader",[],{},1127],["ZeroRewriteRules",[],{"rewrite_rules":{},"whitelist":{"\/hr\/r":1,"\/hr\/p":1,"\/zero\/unsupported_browser\/":1,"\/zero\/policy\/optin":1,"\/zero\/optin\/write\/":1,"\/zero\/optin\/legal\/":1,"\/zero\/optin\/free\/":1,"\/about\/privacy\/":1,"\/about\/privacy\/update\/":1,"\/privacy\/explanation\/":1,"\/zero\/toggle\/welcome\/":1,"\/zero\/toggle\/nux\/":1,"\/zero\/toggle\/settings\/":1,"\/fup\/interstitial\/":1,"\/work\/landing":1,"\/work\/login\/":1,"\/work\/email\/":1,"\/ai.php":1,"\/js_dialog_resources\/dialog_descriptions_android.json":0,"\/connect\/jsdialog\/MPlatformAppInvitesJSDialog\/":0,"\/connect\/jsdialog\/MPlatformOAuthShimJSDialog\/":0,"\/connect\/jsdialog\/MPlatformLikeJSDialog\/":0,"\/qp\/interstitial\/":1,"\/qp\/action\/redirect\/":1,"\/qp\/action\/close\/":1,"\/zero\/support\/ineligible\/":1,"\/zero_balance_redirect\/":1,"\/zero_balance_redirect":1,"\/zero_balance_redirect\/l\/":1,"\/l.php":1,"\/lsr.php":1,"\/ajax\/dtsg\/":1,"\/checkpoint\/block\/":1,"\/exitdsite":1,"\/zero\/balance\/pixel\/":1,"\/zero\/balance\/":1,"\/zero\/balance\/carrier_landing\/":1,"\/zero\/flex\/logging\/":1,"\/tr":1,"\/tr\/":1,"\/sem_campaigns\/sem_pixel_test\/":1,"\/bookmarks\/flyout\/body\/":1,"\/zero\/subno\/":1,"\/confirmemail.php":1,"\/policies\/":1,"\/mobile\/internetdotorg\/classifier\/":1,"\/zero\/dogfooding":1,"\/xti.php":1,"\/zero\/fblite\/config\/":1,"\/hr\/zsh\/wc\/":1,"\/ajax\/bootloader-endpoint\/":1,"\/mobile\/zero\/carrier_page\/":1,"\/mobile\/zero\/carrier_page\/education_page\/":1,"\/mobile\/zero\/carrier_page\/feature_switch\/":1,"\/mobile\/zero\/carrier_page\/settings_page\/":1,"\/aloha_check_build":1,"\/upsell\/zbd\/softnudge\/":1,"\/mobile\/zero\/af_transition\/":1,"\/mobile\/zero\/af_transition\/action\/":1,"\/mobile\/zero\/freemium\/":1,"\/mobile\/zero\/freemium\/redirect\/":1,"\/mobile\/zero\/freemium\/zero_fup\/":1,"\/privacy\/policy\/":1,"\/privacy\/center\/":1,"\/data\/manifest\/":1,"\/cmon":1,"\/cmon\/":1,"\/zero\/minidt\/":1,"\/diagnostics":1,"\/diagnostics\/":1,"\/4oh4.php":1,"\/autologin.php":1,"\/birthday_help.php":1,"\/checkpoint\/":1,"\/contact-importer\/":1,"\/cr.php":1,"\/legal\/terms\/":1,"\/login.php":1,"\/login\/":1,"\/mobile\/account\/":1,"\/n\/":1,"\/remote_test_device\/":1,"\/upsell\/buy\/":1,"\/upsell\/buyconfirm\/":1,"\/upsell\/buyresult\/":1,"\/upsell\/promos\/":1,"\/upsell\/continue\/":1,"\/upsell\/h\/promos\/":1,"\/upsell\/loan\/learnmore\/":1,"\/upsell\/purchase\/":1,"\/upsell\/promos\/upgrade\/":1,"\/upsell\/buy_redirect\/":1,"\/upsell\/loan\/buyconfirm\/":1,"\/upsell\/loan\/buy\/":1,"\/upsell\/sms\/":1,"\/wap\/a\/channel\/reconnect.php":1,"\/wap\/a\/nux\/wizard\/nav.php":1,"\/wap\/appreg.php":1,"\/wap\/birthday_help.php":1,"\/wap\/c.php":1,"\/wap\/confirmemail.php":1,"\/wap\/cr.php":1,"\/wap\/login.php":1,"\/wap\/r.php":1,"\/zero\/datapolicy":1,"\/a\/timezone.php":1,"\/a\/bz":1,"\/bz\/reliability":1,"\/r.php":1,"\/mr\/":1,"\/reg\/":1,"\/registration\/log\/":1,"\/terms\/":1,"\/f123\/":1,"\/expert\/":1,"\/experts\/":1,"\/terms\/index.php":1,"\/terms.php":1,"\/srr\/":1,"\/msite\/redirect\/":1,"\/fbs\/pixel\/":1,"\/contactpoint\/preconfirmation\/":1,"\/contactpoint\/cliff\/":1,"\/contactpoint\/confirm\/submit\/":1,"\/contactpoint\/confirmed\/":1,"\/contactpoint\/login\/":1,"\/preconfirmation\/contactpoint_change\/":1,"\/help\/contact\/":1,"\/survey\/":1,"\/upsell\/loyaltytopup\/accept\/":1,"\/settings\/":1,"\/lite\/":1,"\/zero_status_update\/":1,"\/operator_store\/":1,"\/upsell\/":1,"\/wifiauth\/login\/":1}},1478],["AnalyticsCoreData",[],{"device_id":"$^|AcY40Iwj5LImacRSAdDcYQmsxQKwnEyxMhxRLRUD5ltTZFBPbAjHplTbshPH1gnGKMxiocqTIGxrOAArFKYKrzI|fd.AcbeRTqXqVIbuP3dakX3paGigqZR_5Paljci7d_gUQ97eRL-Rn-zPJqqB9PHKqhy6O1OWG-WAWquIBS-09YGnyzG","app_id":"167028690535322","app_version":"1027.622.497.0 (1027622497)","enable_bladerunner":false,"enable_ack":true,"push_phase":"C3","enable_observer":false,"enable_cmcd_observer":false,"enable_dataloss_timer":false,"enable_fallback_for_br":true,"queue_activation_experiment":false,"max_delay_br_queue":60000,"max_delay_br_queue_immediate":3,"max_delay_br_init_not_complete":3000,"consents":{},"app_universe":1,"br_stateful_migration_on":true,"enable_non_fb_br_stateless_by_default":false,"use_falco_as_mutex_key":false,"is_intern":false,"identity":{"appScopedIdentity":"0","claim":"hmac.AR2nSfeAbRFHAsjfbF05MUobi8kV2rIxD2cjVv1U_FQoL43x"}},5237]],"require":[["FbtLogging"],["IntlQtEventFalcoEvent"],["emptyFunction","thatReturns",["RequireDeferredReference"],[[{"__dr":"FbtLogging"},{"__dr":"IntlQtEventFalcoEvent"}]]],["CometBTManifestLoader","init",[],[]],["RequireDeferredReference","unblock",[],[["FbtLogging","IntlQtEventFalcoEvent"],"sd"]],["RequireDeferredReference","unblock",[],[["FbtLogging","IntlQtEventFalcoEvent"],"css"]],["DeferredJSResourceScheduler",null,null,[["WEbMEyT","fgqZU4Y","JvuPoM ","rG1CrjG"]]]],"phd2_indexes":":36,39,249,19"}},{"__bbox":{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierThreeBeforeScheduler"]]]}},{"__bbox":{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierThreeInsideScheduler"]]]}}]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="85" data-sjs="" data-processed="1">
+{"require":[["qplTimingsServerJS",null,null,["7554204830949708078","tierThreeEnd"]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+
+<script type="application/json" data-content-len="2415" data-sjs="" data-processed="1">
+{"require":[["CometQPLPayloadStore","storePayloadMap",null,[{"7554204830949708078":{"css\/385ysocrqbs4gg4w.pkg,css\/antdv5690w848kcs.pkg,css\/7iys0r8bwt8ggkwo.pkg.__composite__.css":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v5\/y8\/l\/0,cross\/xUKSS7BdJtgle8nEP60YRG5sITnpGLOVK.css","refs":["htmlStart","tierOne","tierTwo"]},"js\/dz4osvn9c54w4s04.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/yK\/r\/nm6zFCzCNrS.js","refs":["htmlStart","tierOne","tierTwo","tierThree"]},"js\/9kn1bap1o84k84w4.pkg,js\/zrruzjb8668wgo44.pkg.__composite__.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4iG_L4\/yc\/l\/id_ID-j\/m_TnB7h2OCAp55HfXW__mM.js","refs":["htmlStart","tierOne","tierTwo"]},"js\/7wf1f1hrsk8wsosw.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/yW\/r\/H-7ukExJaoK.js","refs":["htmlStart","tierOne"]},"js\/c62y5i21ho0scsks.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/yo\/r\/-IUEk5o253S.js","refs":["htmlStart","tierOne","tierTwo"]},"js\/cdjbd7gom7wcs8c8.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/ya\/r\/kxmRfbSZJOQ.js","refs":["htmlStart","tierTwo"]},"js\/8v5cwptptz40sc8s.pkg,js\/88mt52svhuw4cgc0.pkg.__composite__.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/yn\/r\/sjLw2hXzUI2KgDRyNq4h2s.js","refs":["htmlStart","tierTwo"]},"js\/6cpfbd1n5kg8co0g.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/y7\/r\/HqFx3B7PXG3.js","refs":["htmlStart","tierTwo"]},"js\/dhbzymhjd20c4kss.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/yM\/r\/08EtrO7n98k.js","refs":["htmlStart","tierTwo"]},"js\/1rusdjm3uh340coo.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/y8\/r\/bkGFxMGE9cj.js","refs":["htmlStart","tierTwo"]},"js\/8rl944v31c00408g.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4ihKP4\/yt\/l\/id_ID-j\/9YJhdBlduHj.js","refs":["tierTwo"]},"js\/3r59zrs61m4gwkg4.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/yN\/r\/U77aB06GJyF.js","refs":["tierThree"]},"js\/qrfonhze5vkwggs0.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4iaUv4\/ys\/l\/id_ID-j\/QNQOlDC33G0.js","refs":["tierThree"]},"js\/64y9wrrsaw00s400.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4ibHI4\/yG\/l\/id_ID-j\/WW-SdlQqp9e.js","refs":["tierThree"]},"js\/3ctqq2adjpog4484.pkg.js":{"url":"https:\/\/static.whatsapp.net\/rsrc.php\/v4\/y4\/r\/xFzncp9LOxO.js","refs":["tierThree"]}}}]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="69" data-sjs="" data-processed="1">
+{"require":[["qplTagServerJS",null,null,[["lastServerTagFlushed"]]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="3475" data-sjs="" data-processed="1">
+{"require":[["qplTimingsServerJS",null,null,["7554204830949708078-server","earlyFlushStart",9]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genEFRsrcStart",78]],["qplTimingsServerJS",null,null,["7554204830949708078-server","htmlStart",87]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genEFRsrcEnd",87]],["qplTimingsServerJS",null,null,["7554204830949708078-server","earlyFlushEnd",88]],["qplTimingsServerJS",null,null,["7554204830949708078-server","cometPageRender",89]],["qplTimingsServerJS",null,null,["7554204830949708078-server","allPreloadersStart",89]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierOneStart",89]],["qplTimingsServerJS",null,null,["7554204830949708078-server","requireCorePageComponentsStart",89]],["qplTimingsServerJS",null,null,["7554204830949708078-server","requireCorePageComponentsEnd",90]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genHeadStart",90]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genHeadEnd",90]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genBodyStart",90]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genRenderSplashScreenStart",90]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genRenderSplashScreenEnd",90]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genBodyEnd",90]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierOneIjsStart",90]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierOneIjsEnd",91]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierOneJSCallStart",91]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierOneJSCallEnd",91]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierOneSsrStart",91]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierOneSsrEnd",91]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierOneHrpStart",94]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierOneHrpEnd",95]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierOneEnd",95]],["qplTimingsServerJS",null,null,["7554204830949708078-server","tierOne",96]],["qplTimingsServerJS",null,null,["7554204830949708078-server","tierOnePreloadersStart",96]],["qplTimingsServerJS",null,null,["7554204830949708078-server","tierOnePreloadersEnd",96]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierTwoStart",96]],["qplTimingsServerJS",null,null,["7554204830949708078-server","tierTwoPreloadersStart",99]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierTwoEnd",101]],["qplTimingsServerJS",null,null,["7554204830949708078-server","tierTwo",102]],["qplTimingsServerJS",null,null,["7554204830949708078-server","tierTwoPreloadersEnd",102]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierThreeStart",102]],["qplTimingsServerJS",null,null,["7554204830949708078-server","genTierThreeEnd",107]],["qplTimingsServerJS",null,null,["7554204830949708078-server","tierThree",108]],["qplTimingsServerJS",null,null,["7554204830949708078-server","tierThreePreloadersStart",108]],["qplTimingsServerJS",null,null,["7554204830949708078-server","tierThreePreloadersEnd",108]],["qplTimingsServerJS",null,null,["7554204830949708078-server","responseEnd",108]],["qplTimingsServerJS",null,null,["7554204830949708078-server","responseStart",1]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="134" data-sjs="" data-processed="1">
+{"require":[["qplAnnotationsIntServerJS",null,null,["7554204830949708078-server","is_defer_js_download_until_dom_content_loaded",0]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="2" data-sjs="" data-processed="1">
+{}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<script type="application/json" data-content-len="163" data-sjs="" data-processed="1">
+{"require":[["CometQPLPayloadStore","storePayloadBytesSent",null,[{"htmlStart":[9514,3244],"tierOne":[14225,4285],"tierTwo":[4903,987],"tierThree":[8042,2138]}]]]}
+</script>
+
+
+<script src="data:text/javascript;base64,cmVxdWlyZUxhenkoWyJTZXJ2ZXJKU1BheWxvYWRMaXN0ZW5lciJdLGZ1bmN0aW9uKG0pe20ucHJvY2VzcygpO30sbnVsbCwweDEwMCk=" nonce="" data-btmanifest="1027622497_main">
+
+</script>
+
+
+<div id="has-finished-comet-page" hidden="" style="display: none;">
+
+</div>
+
+
+
+</body>
+
+</html>
